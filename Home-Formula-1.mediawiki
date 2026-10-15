@@ -1,3 +1,4 @@
+[[https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fstock.adobe.com%2Ffr%2Fsearch%3Fk%3Df1&ved=0CBcQjRxqFwoTCPDL-c_gu5cDFQAAAAAdAAAAABBq&opi=89978449]]
 = Formule 1 = 
 La '''Formule 1''' (abrégée '''F1''') est la catégorie reine du sport automobile. Un championnat du monde de monoplaces organisé par la FIA, qui se déroule en plusieurs Grands Prix à travers le monde. Le championnat officiel existe depuis le 13 mai 1950, qui et le jour de la première course a Silverstone. <ref>[https://www.hagerty.co.uk/articles/automotive-history/freeze-frame-farina-wins-first-f1-championship-race/], Hagerty.</ref>
 
@@ -5,8 +6,6 @@ La '''Formule 1''' (abrégée '''F1''') est la catégorie reine du sport automob
 
 La F1 est un sport qui réunit sport, et technologie. Chaque saison,les écuries repoussent les limites de l'ingénierie. Et 2026 marque une nouvelle ère avec un règlement entièrement nouveau.
 
-== Notes et références ==
-<references/>
 
 = Histoire de la Formule 1 =
 == Le championnat ==
@@ -21,15 +20,33 @@ Le premier champion du monde est l'Italien '''Giuseppe Farina''' qui pilotait po
 * 2025 : Lando Norris champion, à deux points de Max Verstappen<ref name="rtr">[https://rtrsports.com/fr/?p=356139 « Les meilleurs pilotes de Formule 1 en 2026 »], RTR Sports, septembre 2026.</ref>
 * 2026 : nouveau règlement
 
-== Notes et références ==
-<references />
 
 = Écuries-et-pilotes =
 == La grille 2026 ==
 La saison 2026 compte '''11 écuries et 22 pilotes'''<ref name="rtr">[https://rtrsports.com/fr/?p=356139 « Les meilleurs pilotes de Formule 1 en 2026 »]. Cette année deux nouvelles écuries rejoignent la grille : '''Audi''' reprend Sauber (Alfa Romeo) et concoit son propre moteur, avec Niko Hulkenberg comme premier pilote. '''Cadillac''' devient la 11<sup>e</sup> écuries, avec des moteurs Ferrari et le duo Perez-Bottas
-<ref> name="gp247">[https://www.grandprix247.com/formula-1-news/formula-1-2026-a-focus-on-the-new-rules « Formula 1 2026: A focus on the new rules »], GrandPrix247, 2025.</ref>
+<ref>[https://www.grandprix247.com/formula-1-news/formula-1-2026-a-focus-on-the-new-rules « Formula 1 2026: A focus on the new rules »], GrandPrix247, 2025.</ref>
+
+== La saison 2026 ==
+Après le '''Grand Prix de Singapour''' du 11 octobre, Kimi Antonelli (Mercedes) mène le championnat avec '''340 points'''.<ref>[https://fr.motorsport.com/f1/standings/2026/ Classement championnat des pilotes Formule 1]
+
+== Les légendes ==
+Les légendes les plus connues de nos jours sont '''Lewis Hamilton'''<ref>https://fr.wikipedia.org/wiki/Lewis_Hamilton</ref> (7 titres) et '''Michael Schumacher'''<ref>https://fr.wikipedia.org/wiki/Michael_Schumacher</ref> (7 titres). Mais il existe d'autres monuments de la catégorie reine tels que '''Ayrton Senna'''<ref>https://fr.wikipedia.org/wiki/Ayrton_Senna</ref> (3 titres), '''Alain Prost'''<ref>https://fr.wikipedia.org/wiki/Alain_Prost</ref> (4 titres) et puis '''Sebastian Vettel'''<ref>https://fr.wikipedia.org/wiki/Sebastian_Vettel</ref> (4 titres). À ce jour '''Max Verstappen'''<ref>https://fr.wikipedia.org/wiki/Max_Verstappen</ref> (4 titres) est le pilote le plus récent qu'on peut qualifier de légende, nottament en réalisant une écrasante domination de 2022 à 2025 avec '''RedBull'''.
 
 
+= Le règlement 2026 =
+La saison 2026 est une révolution technique, pensée pour bousculer la hiérarchie établie.<ref name="europe1">[https://www.europe1.fr/sport/ecuries-reglement-technique-circuits-la-formule-1-fait-sa-revolution-en-2026-901197 « La Formule 1 fait sa révolution en 2026 »], Europe 1.</ref>
 
+== Voitures plus légères ==
+* Poids minimum qui passe de 798 kg à '''768 kg'''
+* Empattement qui passe de 3,6 m à '''3,4 m'''
+* Largeur qui passe de 2,0 m à '''1,9 m'''<ref name="bein">[https://prod.beinsports.com/en-us/motorsports/motorsports-formula-1/articles/formula-1-reinvents-its-future-inside-the-new-2026-era-2026-03-04 « Formula 1 Reinvents Its Future »], beIN Sports, 2026.</ref>
 
-= Règlement =
+== Moteur ==
+* Le V6 turbo de 1,6 l est conservé, mais la moitié de la puissance vient désormais de l'électrique.<ref name="lvr">[https://lesvoitures.fr/f1-2026-reglement-technique-f1-2026/ « F1 2026 : le règlement technique »], Les Voitures.</ref>
+* Carburants 100 % durables, et suppression du MGU-H.<ref name="bein" />
+
+== Fin du DRS ==
+Le DRS disparaît au profit de l'aérodynamique active (« X-Mode » en ligne droite, « Z-Mode » en virage).<ref name="gp247">[https://www.grandprix247.com/formula-1-news/formula-1-2026-a-focus-on-the-new-rules « Formula 1 2026: A focus on the new rules »], GrandPrix247, 2025.</ref>
+
+== Notes et références ==
+<references />
